@@ -155,7 +155,7 @@ describe("functions/api/publico", () => {
       tabelas["rpc/get_public_menu"] = versao(1) as unknown as unknown[];
       await pedir();
       vi.advanceTimersByTime(61_000);
-      delete tabelas["rpc/get_public_menu"]; // o banco passa a responder 500
+      delete tabelas["rpc/get_public_menu"]; // the database starts answering 500
 
       expect(await pedir()).toEqual({ cache: "STALE", corpo: versao(1) });
       await Promise.all(pendentes);

@@ -196,7 +196,7 @@ CREATE POLICY "select_usuarios" ON public.usuarios
     -- The user sees their own profile
     (SELECT auth.uid()) = id
     OR
-    -- Admins see all
+    -- Admins see everything
     EXISTS (
       SELECT 1 FROM admins
       WHERE admins.user_id = (SELECT auth.uid()) AND admins.ativo = true

@@ -46,7 +46,7 @@ CREATE POLICY "Admins podem ver todos os banners" ON public.banners
   ));
 
 
--- ============ TABELA: business_owners ============
+-- ============ TABLE: business_owners ============
 
 DROP POLICY IF EXISTS "Apenas admins podem gerenciar proprietários" ON public.business_owners;
 CREATE POLICY "Apenas admins podem gerenciar proprietários" ON public.business_owners
@@ -111,7 +111,7 @@ CREATE POLICY "Usuarios podem visualizar proprios favoritos" ON public.favoritos
   FOR SELECT USING ((SELECT auth.uid()) = usuario_id);
 
 
--- ============ TABELA: menu_categories ============
+-- ============ TABLE: menu_categories ============
 
 DROP POLICY IF EXISTS "Proprietários podem gerenciar suas categorias" ON public.menu_categories;
 CREATE POLICY "Proprietários podem gerenciar suas categorias" ON public.menu_categories
@@ -123,7 +123,7 @@ CREATE POLICY "Proprietários podem gerenciar suas categorias" ON public.menu_ca
   ));
 
 
--- ============ TABELA: menu_items ============
+-- ============ TABLE: menu_items ============
 
 DROP POLICY IF EXISTS "Proprietários podem gerenciar seus itens" ON public.menu_items;
 CREATE POLICY "Proprietários podem gerenciar seus itens" ON public.menu_items
