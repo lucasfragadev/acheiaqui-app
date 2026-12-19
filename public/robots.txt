@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+Disallow: /src/
+Disallow: /node_modules/
+
+Disallow: /login
+Disallow: /admin
+
+Sitemap: https://acheiaqui.app.br/sitemap.xml
